@@ -1,0 +1,1 @@
+![Boruvka MST](https://github.com/armin-reichert/mazes/blob/master/MazeDemos/images/maze_BoruvkaMST_300x200.gif)
