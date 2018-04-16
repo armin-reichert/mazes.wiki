@@ -1,0 +1,1 @@
+![Reverse-Delete MST](https://github.com/armin-reichert/mazes/blob/master/MazeDemos/images/maze_ReverseDeleteMST_300x200.gif)
