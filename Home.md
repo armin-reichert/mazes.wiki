@@ -65,7 +65,7 @@ Implemented maze generation algorithms:
 
 ### Graph Traversal:
 
-#### [Random Breadth-First-Search](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/RandomBFS.java)
+#### [Random Breadth-First-Search](/MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/RandomBFS.java)
 
 [[/images/gen/maze_80x60_RandomBFS.gif|Random BFS]]
 #### [Random Depth-First-Search, iterative](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/IterativeDFS.java)
