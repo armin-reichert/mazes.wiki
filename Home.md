@@ -67,47 +67,46 @@ Implemented maze generation algorithms:
 
 #### [Random Breadth-First-Search](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/RandomBFS.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_RandomBFS.gif)
 [[/images/gen/maze_80x60_RandomBFS.gif|Random BFS]]
 #### [Random Depth-First-Search, iterative](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/IterativeDFS.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_IterativeDFS.gif)
+[[/images/gen/maze_80x60_IterativeDFS.gif|]]
 
 #### [Random Depth-First-Search, recursive](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/RecursiveDFS.java)
 
-![](MazeAlgorithms/images/gen/maze_40x30_RecursiveDFS.gif)
+[[/images/gen/maze_40x30_RecursiveDFS.gif|]]
 
 ### [Growing tree](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTree.java)
 
 - [Growing tree (always first vertex selected)](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysFirst.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_GrowingTreeAlwaysFirst.gif)
+[[/images/gen/maze_80x60_GrowingTreeAlwaysFirst.gif|]]
 
 - [Growing tree (always last vertex selected)](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysLast.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_GrowingTreeAlwaysLast.gif)
+[[/images/gen/maze_80x60_GrowingTreeAlwaysLast.gif|]]
 
 - [Growing tree (always random vertex selected)](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysRandom.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_GrowingTreeAlwaysRandom.gif)
+[[/images/gen/maze_80x60_GrowingTreeAlwaysRandom.gif|]]
 
 - [Growing tree (last or random vertex selected)](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeLastOrRandom.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_GrowingTreeLastOrRandom.gif)
+[[/images/gen/maze_80x60_GrowingTreeLastOrRandom.gif|]]
 
 ### Minimum Spanning Tree:
 
 #### [Boruvka](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/BoruvkaMST.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_BoruvkaMST.gif)
+[[/images/gen/maze_80x60_BoruvkaMST.gif|]]
 
 #### [Kruskal](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/KruskalMST.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_KruskalMST.gif)
+[[/images/gen/maze_80x60_KruskalMST.gif|]]
 
 #### [Prim](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/PrimMST.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_PrimMST.gif)
+[[/images/gen/maze_80x60_PrimMST.gif|]]
 
 #### [Reverse-Delete, base algorithm](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST.java)
 
@@ -119,57 +118,57 @@ Implemented maze generation algorithms:
 
   - [Reverse-Delete, Hill Climbing variant](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_HillClimbing.java)
 
-![](MazeAlgorithms/images/gen/maze_40x25_ReverseDeleteMST.gif)
+[[/images/gen/maze_40x25_ReverseDeleteMST.gif|]]
 
 ### Uniform Spanning Tree:
 
 #### [Aldous-Broder](MazeAlgorithms/src/main/java/de/amr/maze/alg/ust/AldousBroderUST.java)
 
-![](MazeAlgorithms/images/gen/maze_8x8_AldousBroderUST.gif)
+[[/images/gen/maze_8x8_AldousBroderUST.gif|]]
 
 #### [Houston](MazeAlgorithms/src/main/java/de/amr/maze/alg/ust/AldousBroderWilsonUST.java)
 
 #### [Wilson's algorithm](MazeAlgorithms/src/main/java/de/amr/maze/alg/ust) (16 different variants)
 
-![](MazeAlgorithms/images/gen/maze_80x60_WilsonUSTRandomCell.gif)
+[[/images/gen/maze_80x60_WilsonUSTRandomCell.gif|]]
 
-![](MazeAlgorithms/images/gen/maze_80x60_WilsonUSTCollapsingCircle.gif)
+[[/images/gen/maze_80x60_WilsonUSTCollapsingCircle.gif|]]
 
-![](MazeAlgorithms/images/gen/maze_80x60_WilsonUSTRecursiveCrosses.gif)
+[[/images/gen/maze_80x60_WilsonUSTRecursiveCrosses.gif|]]
 
 ### Other algorithms:
 
 #### [Binary Tree, top-to-bottom](MazeAlgorithms/src/main/java/de/amr/maze/alg/BinaryTree.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_BinaryTree.gif)
+[[/images/gen/maze_80x60_BinaryTree.gif|]]
 
 #### [Binary Tree, random](MazeAlgorithms/src/main/java/de/amr/maze/alg/BinaryTreeRandom.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_BinaryTreeRandom.gif)
+[[/images/gen/maze_80x60_BinaryTreeRandom.gif|]]
 
 #### [Eller's algorithm](MazeAlgorithms/src/main/java/de/amr/maze/alg/Eller.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_Eller.gif)
+[[/images/gen/maze_80x60_Eller.gif|]]
 
 #### [Armin's algorithm](MazeAlgorithms/src/main/java/de/amr/maze/alg/Armin.java) (like Eller's but growing the maze inside-out)
 
-![](MazeAlgorithms/images/gen/maze_80x60_EllerInsideOut.gif)
+[[/images/gen/maze_80x60_EllerInsideOut.gif|]]
 
 #### [Sidewinder](MazeAlgorithms/src/main/java/de/amr/maze/alg/Sidewinder.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_Sidewinder.gif)
+[[/images/gen/maze_80x60_Sidewinder.gif|]]
 
 #### [Hunt-And-Kill, top-to-bottom](MazeAlgorithms/src/main/java/de/amr/maze/alg/HuntAndKill.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_HuntAndKill.gif)
+[[/images/gen/maze_80x60_HuntAndKill.gif|]]
 
 #### [Hunt-And-Kill, random](MazeAlgorithms/src/main/java/de/amr/maze/alg/HuntAndKillRandom.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_HuntAndKillRandom.gif)
+[[/images/gen/maze_80x60_HuntAndKillRandom.gif|]]
 
 #### [Recursive division](MazeAlgorithms/src/main/java/de/amr/maze/alg/RecursiveDivision.java)
 
-![](MazeAlgorithms/images/gen/maze_80x60_RecursiveDivision.gif)
+[[/images/gen/maze_80x60_RecursiveDivision.gif|]]
 
 ### Path finding algorithms:
 The [graph](https://github.com/armin-reichert/graph) library contains the following path finder implementations:
