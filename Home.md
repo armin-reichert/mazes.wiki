@@ -68,67 +68,67 @@ Implemented maze generation algorithms:
 #### [Random Breadth-First-Search](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/RandomBFS.java)
 
 [[/images/gen/maze_80x60_RandomBFS.gif|Random BFS]]
-#### [Random Depth-First-Search, iterative](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/IterativeDFS.java)
+#### [Random Depth-First-Search, iterative](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/IterativeDFS.java)
 
 [[/images/gen/maze_80x60_IterativeDFS.gif|]]
 
-#### [Random Depth-First-Search, recursive](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/RecursiveDFS.java)
+#### [Random Depth-First-Search, recursive](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/RecursiveDFS.java)
 
 [[/images/gen/maze_40x30_RecursiveDFS.gif|]]
 
-### [Growing tree](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTree.java)
+### [Growing tree](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTree.java)
 
-- [Growing tree (always first vertex selected)](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysFirst.java)
+- [Growing tree (always first vertex selected)](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysFirst.java)
 
 [[/images/gen/maze_80x60_GrowingTreeAlwaysFirst.gif|]]
 
-- [Growing tree (always last vertex selected)](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysLast.java)
+- [Growing tree (always last vertex selected)](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysLast.java)
 
 [[/images/gen/maze_80x60_GrowingTreeAlwaysLast.gif|]]
 
-- [Growing tree (always random vertex selected)](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysRandom.java)
+- [Growing tree (always random vertex selected)](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysRandom.java)
 
 [[/images/gen/maze_80x60_GrowingTreeAlwaysRandom.gif|]]
 
-- [Growing tree (last or random vertex selected)](MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeLastOrRandom.java)
+- [Growing tree (last or random vertex selected)](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeLastOrRandom.java)
 
 [[/images/gen/maze_80x60_GrowingTreeLastOrRandom.gif|]]
 
 ### Minimum Spanning Tree:
 
-#### [Boruvka](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/BoruvkaMST.java)
+#### [Boruvka](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/BoruvkaMST.java)
 
 [[/images/gen/maze_80x60_BoruvkaMST.gif|]]
 
-#### [Kruskal](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/KruskalMST.java)
+#### [Kruskal](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/KruskalMST.java)
 
 [[/images/gen/maze_80x60_KruskalMST.gif|]]
 
-#### [Prim](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/PrimMST.java)
+#### [Prim](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/PrimMST.java)
 
 [[/images/gen/maze_80x60_PrimMST.gif|]]
 
-#### [Reverse-Delete, base algorithm](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST.java)
+#### [Reverse-Delete, base algorithm](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST.java)
 
-  - [Reverse-Delete, DFS variant](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_DFS.java)
+  - [Reverse-Delete, DFS variant](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_DFS.java)
 
-  - [Reverse-Delete, BFS variant](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_BFS.java)
+  - [Reverse-Delete, BFS variant](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_BFS.java)
 
-  - [Reverse-Delete, Best FS variant](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_BestFS.java)
+  - [Reverse-Delete, Best FS variant](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_BestFS.java)
 
-  - [Reverse-Delete, Hill Climbing variant](MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_HillClimbing.java)
+  - [Reverse-Delete, Hill Climbing variant](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_HillClimbing.java)
 
 [[/images/gen/maze_40x25_ReverseDeleteMST.gif|]]
 
 ### Uniform Spanning Tree:
 
-#### [Aldous-Broder](MazeAlgorithms/src/main/java/de/amr/maze/alg/ust/AldousBroderUST.java)
+#### [Aldous-Broder](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/ust/AldousBroderUST.java)
 
 [[/images/gen/maze_8x8_AldousBroderUST.gif|]]
 
-#### [Houston](MazeAlgorithms/src/main/java/de/amr/maze/alg/ust/AldousBroderWilsonUST.java)
+#### [Houston](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/ust/AldousBroderWilsonUST.java)
 
-#### [Wilson's algorithm](MazeAlgorithms/src/main/java/de/amr/maze/alg/ust) (16 different variants)
+#### [Wilson's algorithm](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/ust) (16 different variants)
 
 [[/images/gen/maze_80x60_WilsonUSTRandomCell.gif|]]
 
@@ -138,35 +138,35 @@ Implemented maze generation algorithms:
 
 ### Other algorithms:
 
-#### [Binary Tree, top-to-bottom](MazeAlgorithms/src/main/java/de/amr/maze/alg/BinaryTree.java)
+#### [Binary Tree, top-to-bottom](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/BinaryTree.java)
 
 [[/images/gen/maze_80x60_BinaryTree.gif|]]
 
-#### [Binary Tree, random](MazeAlgorithms/src/main/java/de/amr/maze/alg/BinaryTreeRandom.java)
+#### [Binary Tree, random](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/BinaryTreeRandom.java)
 
 [[/images/gen/maze_80x60_BinaryTreeRandom.gif|]]
 
-#### [Eller's algorithm](MazeAlgorithms/src/main/java/de/amr/maze/alg/Eller.java)
+#### [Eller's algorithm](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/Eller.java)
 
 [[/images/gen/maze_80x60_Eller.gif|]]
 
-#### [Armin's algorithm](MazeAlgorithms/src/main/java/de/amr/maze/alg/Armin.java) (like Eller's but growing the maze inside-out)
+#### [Armin's algorithm](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/Armin.java) (like Eller's but growing the maze inside-out)
 
 [[/images/gen/maze_80x60_EllerInsideOut.gif|]]
 
-#### [Sidewinder](MazeAlgorithms/src/main/java/de/amr/maze/alg/Sidewinder.java)
+#### [Sidewinder](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/Sidewinder.java)
 
 [[/images/gen/maze_80x60_Sidewinder.gif|]]
 
-#### [Hunt-And-Kill, top-to-bottom](MazeAlgorithms/src/main/java/de/amr/maze/alg/HuntAndKill.java)
+#### [Hunt-And-Kill, top-to-bottom](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/HuntAndKill.java)
 
 [[/images/gen/maze_80x60_HuntAndKill.gif|]]
 
-#### [Hunt-And-Kill, random](MazeAlgorithms/src/main/java/de/amr/maze/alg/HuntAndKillRandom.java)
+#### [Hunt-And-Kill, random](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/HuntAndKillRandom.java)
 
 [[/images/gen/maze_80x60_HuntAndKillRandom.gif|]]
 
-#### [Recursive division](MazeAlgorithms/src/main/java/de/amr/maze/alg/RecursiveDivision.java)
+#### [Recursive division](https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/src/main/java/de/amr/maze/alg/RecursiveDivision.java)
 
 [[/images/gen/maze_80x60_RecursiveDivision.gif|]]
 
