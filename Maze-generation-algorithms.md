@@ -1,5 +1,3 @@
-## Maze generation algorithms
-
 This project provides Java implementations of more than 35 algorithms for generating so called "perfect mazes" (which are just spanning trees of undirected graphs).
 
 <img style="width:100%; height=auto" src="https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/images/mazedemoapp.png">
