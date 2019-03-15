@@ -12,13 +12,20 @@ In the end, all the algorithms presented in Jamis Buck's blog and even some new 
 
 Other new algorithms are variations of Wilson's uniform spanning tree algorithm. They result from the different possibilities for selecting the random walk start cells. Because the order in which the random walk start cells are selected is arbitrary, there are lots of interesting choices: For example, one can start the random walks in the order defined by a space-filling curves like [Hilbert](https://github.com/armin-reichert/graph/tree/master/Graph/src/main/java/de/amr/graph/grid/curves/HilbertCurve.java), [Peano](https://github.com/armin-reichert/graph/tree/master/Graph/src/main/java/de/amr/graph/grid/curves/PeanoCurve.java) or [Moore](https://github.com/armin-reichert/graph/tree/master/Graph/src/main/java/de/amr/graph/grid/curves/MooreLCurve.java) curves. You can also use any other interesting pattern for filling a grid. In any case you'll get a visually appealing maze creation process.
 
-Also implemented in this project are path finding algorithms for "solving" the generated mazes: "Breadth-First-Search" and "Depth-First-Search" together with their informed variants "Best-First-Search" and "Hill Climbing". For completeness, the A* and Dijkstra algorithms are also included. The Dijkstra algorithm however does not provide additional value because the graphs of the mazes have uniform edge cost.
+I also implemented a number of path finding algorithms for "solving" the generated mazes: 
+
+* Breadth-First Search 
+* Depth-First Search
+* Greedy Best-First Search
+* Hill Climbing
+* A*
+* Uniform-Cost Search (Dijkstra).
 
 The included [demo application](https://github.com/armin-reichert/mazes-demos/releases/) demonstrates all implemented maze generators and path finders. Using a control panel you can interactively select the generation algorithm, path finder, grid resolution and rendering style ("walls", "passages").
 
 In many implementations of maze generators a sharp differentiation is made between "wall builders" and "passage carvers" which I find slightly misleading. Interpreting a grid vertex as a "room" and a missing edge between two grid neighbors as a "wall" between them is just a matter of rendering the grid:
 
-<img style="width:100%; height=auto" src="https://github.com/armin-reichert/mazes/blob/master/MazeAlgorithms/images/fluent-passage-width-maze.png">
+[[/images/fluent-passage-width-maze.png|Fluent passage width maze]]
 
 To achieve the mentioned goals, I implemented
 - an API for [graph](https://github.com/armin-reichert/graph/tree/master/Graph/src/main/java/de/amr/graph/core/api/Graph.java) and [2D-grid](https://github.com/armin-reichert/graph/tree/master/Graph/src/main/java/de/amr/graph/grid/api/GridGraph2D.java) data structures 
