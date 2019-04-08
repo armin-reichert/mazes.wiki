@@ -39,25 +39,17 @@ To achieve the mentioned goals, I implemented
 This is the maze generator derived from Kruskal's minimum spanning tree algorithm:
 
 ```java
-public class KruskalMST implements MazeGenerator {
+public class KruskalMST extends MazeGenerator {
 
-	private GridGraph2D<TraversalState, Integer> grid;
-	private MazeGridFactory factory;
-
-	public KruskalMST(MazeGridFactory factory, int numCols, int numRows) {
-		this.factory = factory;
-		grid = factory.emptyGrid(numCols, numRows, UNVISITED);
+	public KruskalMST(GridGraph2D<TraversalState, Integer> grid) {
+		super(grid);
 	}
 
 	@Override
-	public GridGraph2D<TraversalState, Integer> getGrid() {
-		return grid;
-	}
-
-	@Override
-	public GridGraph2D<TraversalState, Integer> createMaze(int x, int y) {
+	public void createMaze(int x, int y) {
 		Partition<Integer> forest = new Partition<>();
-		permute(factory.fullGrid(grid.numCols(), grid.numRows(), UNVISITED).edges()).forEach(edge -> {
+		Stream<Edge> fullGridEdges = fullGrid(grid.numCols(), grid.numRows(), UNVISITED).edges();
+		permute(fullGridEdges).forEach(edge -> {
 			int u = edge.either(), v = edge.other();
 			if (forest.find(u) != forest.find(v)) {
 				grid.addEdge(u, v);
@@ -66,7 +58,6 @@ public class KruskalMST implements MazeGenerator {
 				forest.union(u, v);
 			}
 		});
-		return grid;
 	}
 }
 ```
