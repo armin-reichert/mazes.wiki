@@ -28,7 +28,7 @@ The companion repository [graph](https://github.com/armin-reichert/graph) contai
 
 The included [demo application](https://github.com/armin-reichert/mazes-demos/releases/) demonstrates all implemented maze generators and path finders. Using a control panel you can interactively select the generation algorithm, path finder, grid resolution and rendering style ("walls", "passages").
 
-Maze generators are sometimes separated into "wall builders" and "passage carvers". I prefer the graph theoretic view of removing ("building walls") and adding edges ("carving a passage"). If you interpret a vertex as a "room" and a (missing) edge as a "wall" is just a matter of drawing the graph:
+Maze generators are sometimes separated into "wall builders" and "passage carvers". I prefer the graph theoretic view of removing ("building walls") and adding edges ("carving a passage"). Interpreting a vertex as a "room" and a missing edge as a "wall" is just a matter of drawing the graph:
 
 [[/images/fluent-passage-width-maze.png|Fluent passage width maze]]
 
