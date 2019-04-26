@@ -21,13 +21,14 @@ The companion repository [graph](https://github.com/armin-reichert/graph) contai
 * Breadth-First Search 
 * Depth-First Search
 * Greedy Best-First Search
-* Hill Climbing
+* Hill Climbing DFS
 * A*
 * Uniform-Cost Search (Dijkstra).
+* Bidirectional BFS, Dijkstra, A*
 
 The included [demo application](https://github.com/armin-reichert/mazes-demos/releases/) demonstrates all implemented maze generators and path finders. Using a control panel you can interactively select the generation algorithm, path finder, grid resolution and rendering style ("walls", "passages").
 
-In many implementations of maze generators a sharp differentiation is made between "wall builders" and "passage carvers" which I find slightly misleading. Interpreting a grid vertex as a "room" and a missing edge between two grid neighbors as a "wall" between them is just a matter of rendering the grid:
+Maze generators are sometimes separated into "wall builders" and "passage carvers". I prefer the graph theoretic view of removing ("building walls") and adding edges ("carving a passage"). If you interpret a vertex as a "room" and a (missing) edge as a "wall" is just a matter of drawing the graph:
 
 [[/images/fluent-passage-width-maze.png|Fluent passage width maze]]
 
