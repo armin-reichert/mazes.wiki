@@ -33,8 +33,8 @@ Maze generators are sometimes separated into "wall builders" and "passage carver
 [[/images/fluent-passage-width-maze.png|Fluent passage width maze]]
 
 To achieve the mentioned goals, I implemented
-- an API for [graph](https://github.com/armin-reichert/graph/tree/master/graph-core/src/main/java/de/amr/graph/core/api/Graph.java) and [2D-grid](https://github.com/armin-reichert/graph/tree/master/graph-core/src/main/java/de/amr/graph/grid/api/GridGraph2D.java) data structures 
-- a space-efficient implementation of a [2D-grid](https://github.com/armin-reichert/graph/tree/master/graph-core/src/main/java/de/amr/graph/grid/impl/GridGraph.java) with ability to store cell and edge content
+- an API for [graph](https://github.com/armin-reichert/graph/tree/master/graph-core/src/main/java/de/amr/graph/core/api/Graph.java) and [2D-grid](https://github.com/armin-reichert/graph/tree/master/graph-grid/src/main/java/de/amr/graph/grid/api/GridGraph2D.java) data structures 
+- a space-efficient implementation of a [2D-grid](https://github.com/armin-reichert/graph/tree/master/graph-grid/src/main/java/de/amr/graph/grid/impl/GridGraph.java) with ability to store cell and edge content
 - a publish-subscribe mechanism for observing graph/grid operations and different path finding algorithms.
 
 This is the maze generator derived from Kruskal's minimum spanning tree algorithm:
