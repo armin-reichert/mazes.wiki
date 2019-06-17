@@ -141,35 +141,35 @@ Implemented maze generation algorithms:
 
 ### Other algorithms:
 
-#### [Binary Tree, top-to-bottom](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/BinaryTree.java)
+#### [Binary Tree, top-to-bottom](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/BinaryTree.java)
 
 [[/images/gen/maze_80x60_BinaryTree.gif|]]
 
-#### [Binary Tree, random](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/BinaryTreeRandom.java)
+#### [Binary Tree, random](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/BinaryTreeRandom.java)
 
 [[/images/gen/maze_80x60_BinaryTreeRandom.gif|]]
 
-#### [Eller's algorithm](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/Eller.java)
+#### [Eller's algorithm](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/Eller.java)
 
 [[/images/gen/maze_80x60_Eller.gif|]]
 
-#### [Armin's algorithm](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/Armin.java) (like Eller's but growing the maze inside-out)
+#### [Armin's algorithm](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/Armin.java) (like Eller's but growing the maze inside-out)
 
 [[/images/gen/maze_80x60_EllerInsideOut.gif|]]
 
-#### [Sidewinder](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/Sidewinder.java)
+#### [Sidewinder](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/Sidewinder.java)
 
 [[/images/gen/maze_80x60_Sidewinder.gif|]]
 
-#### [Hunt-And-Kill, top-to-bottom](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/HuntAndKill.java)
+#### [Hunt-And-Kill, top-to-bottom](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/HuntAndKill.java)
 
 [[/images/gen/maze_80x60_HuntAndKill.gif|]]
 
-#### [Hunt-And-Kill, random](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/HuntAndKillRandom.java)
+#### [Hunt-And-Kill, random](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/HuntAndKillRandom.java)
 
 [[/images/gen/maze_80x60_HuntAndKillRandom.gif|]]
 
-#### [Recursive division](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/RecursiveDivision.java)
+#### [Recursive division](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/RecursiveDivision.java)
 
 [[/images/gen/maze_80x60_RecursiveDivision.gif|]]
 
