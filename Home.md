@@ -166,7 +166,7 @@ Implemented maze generation algorithms:
 [[/images/gen/maze_80x60_RecursiveDivision.gif|]]
 
 ### Path finding algorithms:
-The [graph](https://github.com/armin-reichert/graph) library contains the following path finder implementations:
+The [graph-search](https://github.com/armin-reichert/graph-search) library contains the following path finder implementations:
 - [Breadth-First-Search](https://github.com/armin-reichert/graph/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/BreadthFirstSearch.java)
 - [Depth-First-Search](https://github.com/armin-reichert/graph/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/DepthFirstSearch.java)
 - [(Greedy) Best-First-Search](https://github.com/armin-reichert/graph/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/BestFirstSearch.java)
