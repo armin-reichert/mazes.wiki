@@ -40,26 +40,18 @@ To achieve the mentioned goals, I implemented
 This is the maze generator derived from Kruskal's minimum spanning tree algorithm:
 
 ```java
-public class KruskalMST extends MazeGenerator {
-
-	public KruskalMST(GridGraph2D<TraversalState, Integer> grid) {
-		super(grid);
-	}
-
-	@Override
-	public void createMaze(int x, int y) {
-		Partition<Integer> forest = new Partition<>();
-		GridGraph2D<?, ?> fullGrid = fullGrid(grid.numCols(), grid.numRows(), Top4.get(), UNVISITED, 0);
-		permute(fullGrid.edges()).forEach(edge -> {
+public void createMaze(int x, int y) {
+	Partition<Integer> forest = new Partition<>();
+	//@formatter:off
+	permute( fullGrid(grid.numCols(), grid.numRows(), grid.getTopology(), UNVISITED, 0).edges() )
+		.filter(edge -> forest.union(edge.either(), edge.other()))
+		.forEach(edge -> {
 			int u = edge.either(), v = edge.other();
-			if (forest.find(u) != forest.find(v)) {
-				forest.union(u, v);
-				grid.addEdge(u, v);
-				grid.set(u, COMPLETED);
-				grid.set(v, COMPLETED);
-			}
+			grid.addEdge(u, v);
+			grid.set(u, COMPLETED);
+			grid.set(v, COMPLETED);
 		});
-	}
+	//@formatter:on
 }
 ```
 Anybody familiar with the Kruskal algorithm will immediately recognize it in this code. The difference is that in the maze generator the edges of a (full) grid are selected in random  order where the original MST algorithm greedily selects the minimum cost edge in each step.
