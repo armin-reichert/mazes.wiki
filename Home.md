@@ -49,16 +49,16 @@ public class KruskalMST extends MazeGenerator {
 	@Override
 	public void createMaze(int x, int y) {
 		Partition<Integer> forest = new Partition<>();
-		GridGraph2D<?, ?> fullGrid = fullGrid(grid.numCols(), grid.numRows(), Top4.get(), UNVISITED, 0);
-		permute(fullGrid.edges()).forEach(edge -> {
-			int u = edge.either(), v = edge.other();
-			if (forest.find(u) != forest.find(v)) {
-				forest.union(u, v);
+		//@formatter:off
+		permute( fullGrid(grid.numCols(), grid.numRows(), grid.getTopology(), UNVISITED, 0).edges() )
+			.filter(edge -> forest.union(edge.either(), edge.other()))
+			.forEach(edge -> {
+				int u = edge.either(), v = edge.other();
 				grid.addEdge(u, v);
 				grid.set(u, COMPLETED);
 				grid.set(v, COMPLETED);
-			}
-		});
+			});
+		//@formatter:on
 	}
 }
 ```
