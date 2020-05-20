@@ -16,7 +16,7 @@ Other new algorithms are variations of [David B. Wilson's](http://dbwilson.com/)
 
 You can also use any other interesting pattern for filling a grid. In any case you'll get a visually appealing maze creation process.
 
-The companion repository [graph](https://github.com/armin-reichert/graph) contains a number of path finding algorithms for "solving" the generated mazes: 
+The companion repository [graph-search](https://github.com/armin-reichert/graph-search) contains a number of path finding algorithms for "solving" the generated mazes: 
 
 * Breadth-First Search 
 * Depth-First Search
