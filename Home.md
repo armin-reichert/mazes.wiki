@@ -42,7 +42,6 @@ This is the maze generator derived from Kruskal's minimum spanning tree algorith
 ```java
 public void createMaze(int x, int y) {
 	Partition<Integer> forest = new Partition<>();
-	//@formatter:off
 	permute( fullGrid(grid.numCols(), grid.numRows(), grid.getTopology(), UNVISITED, 0).edges() )
 		.filter(edge -> forest.union(edge.either(), edge.other()))
 		.forEach(edge -> {
@@ -51,7 +50,6 @@ public void createMaze(int x, int y) {
 			grid.set(u, COMPLETED);
 			grid.set(v, COMPLETED);
 		});
-	//@formatter:on
 }
 ```
 Anybody familiar with the Kruskal algorithm will immediately recognize it in this code. The difference is that in the maze generator the edges of a (full) grid are selected in random  order where the original MST algorithm greedily selects the minimum cost edge in each step.
