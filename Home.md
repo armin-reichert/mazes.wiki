@@ -106,12 +106,6 @@ Implemented maze generation algorithms:
 
   - [Reverse-Delete, DFS variant](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_DFS.java)
 
-  - [Reverse-Delete, BFS variant](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_BFS.java)
-
-  - [Reverse-Delete, Best FS variant](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_BestFS.java)
-
-  - [Reverse-Delete, Hill Climbing variant](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_HillClimbing.java)
-
 [[/images/gen/maze_40x25_ReverseDeleteMST.gif|]]
 
 ### Uniform Spanning Tree:
