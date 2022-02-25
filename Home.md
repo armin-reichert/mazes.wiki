@@ -114,7 +114,7 @@ Implemented maze generation algorithms:
 
 [[/images/gen/maze_8x8_AldousBroderUST.gif|]]
 
-#### [Houston](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/ust/AldousBroderWilsonUST.java)
+#### [Houston](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/ust/AldousBroderWilsonUST.java) (A hybrid of Aldous-Broder and Wilson's)
 
 #### [Wilson's algorithm](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/ust) (16 different variants)
 
