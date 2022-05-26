@@ -30,7 +30,11 @@ The included [demo application](https://github.com/armin-reichert/mazes-demos/re
 
 Maze generators are sometimes separated into "wall builders" and "passage carvers". I prefer the graph theoretic view of removing ("building walls") and adding edges ("carving a passage"). Interpreting a vertex as a "room" and a missing edge as a "wall" is just a matter of drawing the graph:
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/fluent-passage-width-maze.png|Fluent passage width maze]]
+
+</details>
 
 To achieve the mentioned goals, I implemented
 - an API for [graph](https://github.com/armin-reichert/graph/tree/master/graph-core/src/main/java/de/amr/graph/core/api/Graph.java) and [2D-grid](https://github.com/armin-reichert/graph/tree/master/graph-grid/src/main/java/de/amr/graph/grid/api/GridGraph2D.java) data structures 
