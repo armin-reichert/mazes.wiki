@@ -66,31 +66,50 @@ Implemented maze generation algorithms:
 #### [Random Breadth-First-Search](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/RandomBFS.java)
 
 [[/images/gen/maze_80x60_RandomBFS.gif|Random BFS]]
+
 #### [Random Depth-First-Search, iterative](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/IterativeDFS.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_IterativeDFS.gif|]]
+</details>
 
 #### [Random Depth-First-Search, recursive](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/RecursiveDFS.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_40x30_RecursiveDFS.gif|]]
+</details>
 
 ### [Growing tree](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTree.java)
 
 - [Growing tree (always first vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysFirst.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_GrowingTreeAlwaysFirst.gif|]]
+</details>
 
 - [Growing tree (always last vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysLast.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_GrowingTreeAlwaysLast.gif|]]
+</details>
 
 - [Growing tree (always random vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysRandom.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_GrowingTreeAlwaysRandom.gif|]]
+</details>
 
 - [Growing tree (last or random vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeLastOrRandom.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_GrowingTreeLastOrRandom.gif|]]
+</details>
 
 ### Minimum Spanning Tree:
 
