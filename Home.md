@@ -33,7 +33,6 @@ Maze generators are sometimes separated into "wall builders" and "passage carver
 <details>
 <summary>Click to show picture</summary>
 [[/images/fluent-passage-width-maze.png|Fluent passage width maze]]
-
 </details>
 
 To achieve the mentioned goals, I implemented
@@ -65,7 +64,10 @@ Implemented maze generation algorithms:
 
 #### [Random Breadth-First-Search](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/RandomBFS.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_RandomBFS.gif|Random BFS]]
+</details>
 
 #### [Random Depth-First-Search, iterative](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/IterativeDFS.java)
 
@@ -83,14 +85,14 @@ Implemented maze generation algorithms:
 
 ### [Growing tree](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTree.java)
 
-- [Growing tree (always first vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysFirst.java)
+[Growing tree (always first vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysFirst.java)
 
 <details>
 <summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_GrowingTreeAlwaysFirst.gif|]]
 </details>
 
-- [Growing tree (always last vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysLast.java)
+[Growing tree (always last vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysLast.java)
 
 <details>
 <summary>Click to show picture</summary>
@@ -104,32 +106,44 @@ Implemented maze generation algorithms:
 [[/images/gen/maze_80x60_GrowingTreeAlwaysRandom.gif|]]
 </details>
 
-- [Growing tree (last or random vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeLastOrRandom.java)
+[Growing tree (last or random vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeLastOrRandom.java)
 
 <details>
 <summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_GrowingTreeLastOrRandom.gif|]]
 </details>
 
-### Minimum Spanning Tree:
+### Minimum Spanning Tree Algorithms:
 
 #### [Boruvka](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/mst/BoruvkaMST.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_BoruvkaMST.gif|]]
+</details>
 
 #### [Kruskal](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/mst/KruskalMST.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_KruskalMST.gif|]]
+</details>
 
 #### [Prim](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/mst/PrimMST.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_PrimMST.gif|]]
+</details>
 
 #### [Reverse-Delete, base algorithm](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST.java)
 
-  - [Reverse-Delete, DFS variant](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/mst/ReverseDeleteMST_DFS.java)
+Different variants are implemented using different path finder implementations for checking if two vertices are connected.
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_40x25_ReverseDeleteMST.gif|]]
+</details>
 
 ### Uniform Spanning Tree:
 
