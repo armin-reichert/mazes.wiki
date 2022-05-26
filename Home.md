@@ -83,7 +83,7 @@ Implemented maze generation algorithms:
 [[/images/gen/maze_40x30_RecursiveDFS.gif|]]
 </details>
 
-### [Growing tree](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTree.java)
+#### [Growing tree](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTree.java)
 
 [Growing tree (always first vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysFirst.java)
 
@@ -99,7 +99,7 @@ Implemented maze generation algorithms:
 [[/images/gen/maze_80x60_GrowingTreeAlwaysLast.gif|]]
 </details>
 
-- [Growing tree (always random vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysRandom.java)
+[Growing tree (always random vertex selected)](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/traversal/GrowingTreeAlwaysRandom.java)
 
 <details>
 <summary>Click to show picture</summary>
@@ -149,51 +149,87 @@ Different variants are implemented using different path finder implementations f
 
 #### [Aldous-Broder](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/ust/AldousBroderUST.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_8x8_AldousBroderUST.gif|]]
+</details>
 
 #### [Houston](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/ust/AldousBroderWilsonUST.java) (A hybrid of Aldous-Broder and Wilson's)
 
 #### [Wilson's algorithm](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/ust) (16 different variants)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_WilsonUSTRandomCell.gif|]]
+</details>
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_WilsonUSTCollapsingCircle.gif|]]
+</details>
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_WilsonUSTRecursiveCrosses.gif|]]
+</details>
 
 ### Other algorithms:
 
 #### [Binary Tree, top-to-bottom](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/BinaryTree.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_BinaryTree.gif|]]
+</details>
 
 #### [Binary Tree, random](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/BinaryTreeRandom.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_BinaryTreeRandom.gif|]]
+</details>
 
 #### [Eller's algorithm](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/Eller.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_Eller.gif|]]
+</details>
 
 #### [Armin's algorithm](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/Armin.java) (like Eller's but growing the maze inside-out)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_EllerInsideOut.gif|]]
+</details>
 
 #### [Sidewinder](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/Sidewinder.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_Sidewinder.gif|]]
+</details>
 
 #### [Hunt-And-Kill, top-to-bottom](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/HuntAndKill.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_HuntAndKill.gif|]]
+</details>
 
 #### [Hunt-And-Kill, random](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/HuntAndKillRandom.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_HuntAndKillRandom.gif|]]
+</details>
 
 #### [Recursive division](https://github.com/armin-reichert/mazes/blob/master/mazes-algorithms/src/main/java/de/amr/maze/alg/others/RecursiveDivision.java)
 
+<details>
+<summary>Click to show picture</summary>
 [[/images/gen/maze_80x60_RecursiveDivision.gif|]]
+</details>
 
 ### Path finding algorithms:
 The [graph-search](https://github.com/armin-reichert/graph-search) library contains (among others) the following path finder implementations:
