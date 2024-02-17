@@ -232,12 +232,12 @@ Different variants are implemented using different path finder implementations f
 </details>
 
 ### Path finding algorithms:
-The [graph-search](https://github.com/armin-reichert/graph-search) library contains (among others) the following path finder implementations:
-- [Breadth-First-Search](https://github.com/armin-reichert/graph-search/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/BreadthFirstSearch.java)
-- [Depth-First-Search](https://github.com/armin-reichert/graph-search/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/DepthFirstSearch.java)
-- [(Greedy) Best-First-Search](https://github.com/armin-reichert/graph-search/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/BestFirstSearch.java)
-- [Hill Climbing](https://github.com/armin-reichert/graph-search/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/HillClimbingSearch.java)
-- [A* Search](https://github.com/armin-reichert/graph-search/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/AStarSearch.java)
-- [Uniform-Cost Search (Dijkstra)](https://github.com/armin-reichert/graph-search/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/DijkstraSearch.java).
+The [graph-search](https://github.com/armin-reichert/graph) library contains (among others) the following path finder implementations:
+- [Breadth-First-Search](https://github.com/armin-reichert/graph/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/BreadthFirstSearch.java)
+- [Depth-First-Search](https://github.com/armin-reichert/graph/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/DepthFirstSearch.java)
+- [(Greedy) Best-First-Search](https://github.com/armin-reichert/graph/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/BestFirstSearch.java)
+- [Hill Climbing](https://github.com/armin-reichert/graph/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/HillClimbingSearch.java)
+- [A* Search](https://github.com/armin-reichert/graph/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/AStarSearch.java)
+- [Uniform-Cost Search (Dijkstra)](https://github.com/armin-reichert/graph/tree/master/graph-search/src/main/java/de/amr/graph/pathfinder/impl/DijkstraSearch.java).
 
 The "informed" path finders can be used with arbitrary heuristics, for example Euclidean, Manhattan and Chebyshev distance to target.
